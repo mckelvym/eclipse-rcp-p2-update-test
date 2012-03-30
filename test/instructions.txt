@@ -1,0 +1,57 @@
+New Plugin project based on the RCP Mail Template
+New Product Configuration file "Use an existing product".
+New Feature project.
+* Initialize from plug-ins list choosing the name of your plugin(s).
+
+Update product configuration file to be based on features.
+* Add in Dependencies tab the feature project.
+* Add in Dependencies tab the feature 'org.eclipse.equinox.p2.user.ui'
+
+Feature.xml -> Plug-ins and fragments:
+org.apache.commons.logging
+org.eclipse.core.net
+org.eclipse.ecf
+org.eclipse.ecf.filetransfer
+org.eclipse.ecf.identity
+org.eclipse.ecf.provider.filetransfer
+org.eclipse.ecf.provider.filetransfer.ssl
+org.eclipse.ecf.ssl
+org.eclipse.equinox.app
+org.eclipse.equinox.common
+org.eclipse.equinox.concurrent
+org.eclipse.equinox.frameworkadmin
+org.eclipse.equinox.frameworkadmin.equinox
+org.eclipse.equinox.p2.artifact.repository
+org.eclipse.equinox.p2.core
+org.eclipse.equinox.p2.director
+org.eclipse.equinox.p2.engine
+org.eclipse.equinox.p2.exemplarysetup
+org.eclipse.equinox.p2.garbagecollector
+org.eclipse.equinox.p2.jarprocessor
+org.eclipse.equinox.p2.metadata
+org.eclipse.equinox.p2.metadata.repository
+org.eclipse.equinox.p2.repository
+org.eclipse.equinox.p2.ui
+org.eclipse.equinox.p2.ui.sdk
+org.eclipse.equinox.preferences
+org.eclipse.equinox.registry
+org.eclipse.equinox.security
+org.eclipse.equinox.security.ui
+org.eclipse.equinox.simpleconfigurator
+org.eclipse.equinox.simpleconfigurator.manipulator
+org.sat4j.core
+org.sat4j.pb
+
+Feature.xml -> Included Features:
+org.eclipse.equinox.p2.user.ui
+org.eclipse.rcp
+
+Feature.xml -> Dependencies
+"Recompute when feature plug-ins change"
+"Compute"
+
+Save feature.xml.
+
+On Export wizard, make sure to check the box "Generate metadata repository".
+
+Run the exported application and test if it worked.
